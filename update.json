@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4.0",
-  "apkUrl": "https://github.com/anahbk12/pandasave-updates/releases/download/v2.4.0/PandaSave-v2.4.0.apk",
-  "releaseNotesAr": "إضافة نظام التحديث السحابي المباشر من داخل التطبيق والإعدادات عن بُعد عبر GitHub.",
+  "versionCode": 16,
+  "versionName": "2.4.1",
+  "apkUrl": "https://github.com/anahbk12/pandasave-updates/releases/download/v2.4.1/PandaSave-v2.4.1.apk",
+  "releaseNotesAr": "إضافة إشعارات النظام لاكتمال التحميل ومتابعة التنزيل في الخلفية للفيديوهات الكبيرة.",
   "forceUpdate": false
 }
