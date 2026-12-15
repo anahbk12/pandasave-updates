@@ -4,7 +4,7 @@
   "supportUrl": "https://t.me/PandaSaveMedia_bot",
   "adsEnabled": true,
   "bannerEnabled": true,
-  "testAdsEnabled": false,
+  "testAdsEnabled": true,
   "interstitialEveryNDownloads": 3,
   "interstitialCooldownSeconds": 90,
   "promoBannerText": "",
