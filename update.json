@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "2.5.0",
-  "apkUrl": "https://github.com/anahbk12/pandasave-updates/releases/download/v2.5.0/PandaSave-v2.5.0.apk",
-  "releaseNotesAr": "تفعيل نظام الإعلانات الذكي عبر Start.io مع إمكانية التحكم الكامل عن بُعد.",
+  "versionCode": 18,
+  "versionName": "2.5.1",
+  "apkUrl": "https://github.com/anahbk12/pandasave-updates/releases/download/v2.5.1/PandaSave-v2.5.1.apk",
+  "releaseNotesAr": "تحسين عرض إعلانات Start.io وإضافة دعم وضع الاختبار عن بُعد.",
   "forceUpdate": false
 }
