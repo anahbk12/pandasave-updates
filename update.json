@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "2.5.1",
-  "apkUrl": "https://github.com/anahbk12/pandasave-updates/releases/download/v2.5.1/PandaSave-v2.5.1.apk",
-  "releaseNotesAr": "تحسين عرض إعلانات Start.io وإضافة دعم وضع الاختبار عن بُعد.",
+  "versionCode": 19,
+  "versionName": "2.5.2",
+  "apkUrl": "https://github.com/anahbk12/pandasave-updates/releases/download/v2.5.2/PandaSave-v2.5.2.apk",
+  "releaseNotesAr": "حفظ التنزيلات مباشرةً داخل مجلد Download في الهاتف مع الظهور في الاستوديو وإمكانية التبديل من الإعدادات.",
   "forceUpdate": false
 }
