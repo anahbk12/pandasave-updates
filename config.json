@@ -5,8 +5,8 @@
   "adsEnabled": true,
   "bannerEnabled": true,
   "testAdsEnabled": true,
-  "interstitialEveryNDownloads": 3,
-  "interstitialCooldownSeconds": 90,
+  "interstitialEveryNDownloads": 1,
+  "interstitialCooldownSeconds": 0,
   "promoBannerText": "",
   "promoBannerUrl": ""
 }
