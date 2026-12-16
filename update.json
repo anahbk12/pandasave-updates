@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "2.5.3",
-  "apkUrl": "https://github.com/anahbk12/pandasave-updates/releases/download/v2.5.3/PandaSave-v2.5.3.apk",
-  "releaseNotesAr": "تحسين ربط إعلانات Start.io وإعادة المحاولة التلقائية للبانر.",
+  "versionCode": 21,
+  "versionName": "2.5.4",
+  "apkUrl": "https://github.com/anahbk12/pandasave-updates/releases/download/v2.5.4/PandaSave-v2.5.4.apk",
+  "releaseNotesAr": "تفعيل شبكة Monetag كبديل تلقائي لإعلانات Start.io عند عدم توفر إعلانات.",
   "forceUpdate": false
 }
