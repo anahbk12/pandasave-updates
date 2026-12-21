@@ -9,5 +9,8 @@
   "interstitialCooldownSeconds": 90,
   "promoBannerText": "",
   "promoBannerUrl": "",
-  "monetagDirectUrl": "https://uplcm.com/4/12507719"
+  "monetagDirectUrl": "https://uplcm.com/4/12507719",
+  "adsterraBannerKey": "3ee73afee8cacea4bfc2c629adbd5422",
+  "adsterraBannerHost": "bicea.org",
+  "adsterraBannerScriptUrl": "https://bicea.org/22/3ee73afee8cacea4bfc2c629adbd5422"
 }
