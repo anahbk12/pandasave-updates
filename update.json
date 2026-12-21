@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "2.5.4",
-  "apkUrl": "https://github.com/anahbk12/pandasave-updates/releases/download/v2.5.4/PandaSave-v2.5.4.apk",
-  "releaseNotesAr": "تفعيل شبكة Monetag كبديل تلقائي لإعلانات Start.io عند عدم توفر إعلانات.",
+  "versionCode": 22,
+  "versionName": "2.5.5",
+  "apkUrl": "https://github.com/anahbk12/pandasave-updates/releases/download/v2.5.5/PandaSave-v2.5.5.apk",
+  "releaseNotesAr": "إضافة دعم منصة X (تويتر) وتفعيل بانر Adsterra 320x50 تلقائياً.",
   "forceUpdate": false
 }
