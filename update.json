@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "2.5.6",
-  "apkUrl": "https://github.com/anahbk12/pandasave-updates/releases/download/v2.5.6/PandaSave-v2.5.6.apk",
-  "releaseNotesAr": "تبسيط تجربة التحميل وإزالة تعقيدات الكوكيز وتحسين رسائل الخطأ.",
+  "versionCode": 24,
+  "versionName": "2.5.7",
+  "apkUrl": "https://github.com/anahbk12/pandasave-updates/releases/download/v2.5.7/PandaSave-v2.5.7.apk",
+  "releaseNotesAr": "حماية ذكية من مانع الإعلانات، إضافة ميزة دعم المطور عبر InstaPay، وتحسين ظهور بانر Adsterra.",
   "forceUpdate": false
 }
