@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "2.5.8",
-  "apkUrl": "https://github.com/anahbk12/pandasave-updates/releases/download/v2.5.8/PandaSave-v2.5.8.apk",
-  "releaseNotesAr": "إضافة مكتبة الأغاني MP3 مع مشغّل كامل والتشغيل بالخلفية، تطوير مشغّل الفيديو مع الشاشة الكاملة، معاينة سريعة للروابط، جودة 1080p، والبحث في التحميلات.",
+  "versionCode": 26,
+  "versionName": "2.5.9",
+  "apkUrl": "https://github.com/anahbk12/pandasave-updates/releases/download/v2.5.9/PandaSave-v2.5.9.apk",
+  "releaseNotesAr": "إزالة خيار HD الأعلى من 1080p لتوفير الباقة وجعل 1080p أعلى جودة افتراضية مع باقي مميزات مشغّل الأغاني والفيديو.",
   "forceUpdate": false
 }
