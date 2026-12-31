@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "2.5.7",
-  "apkUrl": "https://github.com/anahbk12/pandasave-updates/releases/download/v2.5.7/PandaSave-v2.5.7.apk",
-  "releaseNotesAr": "حماية ذكية من مانع الإعلانات، إضافة ميزة دعم المطور عبر InstaPay، وتحسين ظهور بانر Adsterra.",
+  "versionCode": 25,
+  "versionName": "2.5.8",
+  "apkUrl": "https://github.com/anahbk12/pandasave-updates/releases/download/v2.5.8/PandaSave-v2.5.8.apk",
+  "releaseNotesAr": "إضافة مكتبة الأغاني MP3 مع مشغّل كامل والتشغيل بالخلفية، تطوير مشغّل الفيديو مع الشاشة الكاملة، معاينة سريعة للروابط، جودة 1080p، والبحث في التحميلات.",
   "forceUpdate": false
 }
